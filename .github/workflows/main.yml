@@ -11,3 +11,7 @@ jobs:
     steps:
       - name: print welcome message
         run: echo "Welcome to github actions workflow!"
+      - name: Ceckout repo
+        uses: actions/checkout@v6.0.2
+      - name: list repo files
+        run : ls -la
