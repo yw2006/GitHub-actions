@@ -1,6 +1,14 @@
 name: manual trigger
 on:
   workflow_dispatch:
+    inputs:
+      enviroment:
+        description: "Choose enviroment"
+        default: "staging"
+        type: choice
+        options:
+          - staging
+          - production
 
 jobs:
   deploy:
